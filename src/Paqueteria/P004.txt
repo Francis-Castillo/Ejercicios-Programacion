@@ -1,0 +1,8 @@
+===Paquete===
+Codigo = P004 | Nombre = Marcos Leon
+Fecha salida = 2026-02-25 | Fecha prevista = 2026-03-01
+Fecha real = 2026-03-06
+Estado --> Entregado
+Entregado: si
+Dias en ruta: 9
+Días de retraso: 5

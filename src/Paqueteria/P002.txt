@@ -1,0 +1,8 @@
+===Paquete===
+Codigo = P002 | Nombre = Roberto Cid
+Fecha salida = null | Fecha prevista = 2026-03-20
+Fecha real = null
+Estado --> En preparación
+Entregado: no
+Dias en ruta: 0
+Días de adelanto: 0

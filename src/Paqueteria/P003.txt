@@ -1,0 +1,8 @@
+===Paquete===
+Codigo = P003 | Nombre = Lucia Sanz
+Fecha salida = 2026-03-10 | Fecha prevista = 2026-03-15
+Fecha real = null
+Estado --> En tránsito
+Entregado: no
+Dias en ruta: 0
+Días de adelanto: 0

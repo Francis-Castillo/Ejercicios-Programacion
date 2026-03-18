@@ -1,0 +1,4 @@
+===RESUMEN===
+Total de paquetes entregados hasta la fecha actual: 2
+Total de paquetes pendientes: 2
+Total de paquetes cuya fecha prevista de entrega es mañana: 0
